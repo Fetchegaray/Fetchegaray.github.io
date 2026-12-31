@@ -49,6 +49,12 @@ Está en la pantalla de inicio y no hace falta crear un proyecto.
 - **Total:** millas náuticas, días y horas de navegación, horas en total y, si hay escalas, el tiempo con estadías.
 - **Ver todo** encuadra la ruta completa. **Señales náuticas** muestra u oculta boyas y faros.
 
+### Profundidad de la derrota
+- **En la carta:** la capa **Profundidad** pinta el agua por tramos de metros, con su referencia abajo a la izquierda. Al pasar el mouse dice cuánta agua hay ahí. Se prende y se apaga arriba a la derecha.
+- **Perfil:** en el panel, debajo del total, está la profundidad a lo largo de toda la derrota, con la mínima y dónde cae. Al pasar por el perfil, un punto lo marca en la carta.
+- **Calado** y **Agua bajo la quilla:** si los cargás, marca en rojo los sectores con menos agua que la suma de los dos y dice entre qué millas están.
+- Los datos son de un relieve mundial público, con un detalle de unos 450 m y a nivel medio del mar. **No muestra** dragados, bajos chicos, cascos ni la marea. En ríos y canales suele no haber dato, o figura el fondo natural y no el dragado. Verificá siempre con la carta oficial.
+
 ### Cambiar la derrota a mano
 Arrastrá la línea naranja en la carta y soltala donde quieras: queda un **punto de paso** celeste y la app recalcula. El punto se puede mover. Para quitarlo, tocalo. Puede haber hasta 12 por tramo y tienen que estar en el agua.
 
@@ -63,7 +69,7 @@ En **Evitar** marcá los pasos que no querés usar: Panamá, Suez, Magallanes, B
 - En los canales del Río de la Plata y el Paraná las millas salen de los kilómetros oficiales del río.
 
 ## Qué no tiene en cuenta
-Profundidades, calado y manga máximos de cada canal, dispositivos de separación de tráfico, corrientes, meteorología, hielo ni avisos a los navegantes. Tampoco practicaje ni esperas en los canales. Es un cálculo para planificar: la derrota definitiva la define el capitán con las cartas y publicaciones oficiales vigentes. Para elegir cuándo salir está App Meteo.
+Al elegir el camino, la app no mira la profundidad: la muestra para que la revises. Tampoco tiene en cuenta el calado y la manga máximos de cada canal, dispositivos de separación de tráfico, corrientes, meteorología, hielo ni avisos a los navegantes. Tampoco practicaje ni esperas en los canales. Es un cálculo para planificar: la derrota definitiva la define el capitán con las cartas y publicaciones oficiales vigentes. Para elegir cuándo salir está App Meteo.
 
 ## Tabla de distancias
 Muestra las distancias entre todos los puertos de una lista, de a pares, hasta 40.
@@ -74,6 +80,7 @@ Muestra las distancias entre todos los puertos de una lista, de a pares, hasta 4
 
 ## Informe
 - **PDF:** totales, carta con la derrota, tramos, horarios y los puntos de la derrota con rumbo y distancia. Se le cambia el título y se agrega el buque o el número de viaje en el subtítulo.
+- Con **Profundidad mínima de cada tramo** suma esa tabla al PDF.
 - **GPX:** ruta para cargar en el plotter o en el equipo de a bordo. Revisala punto por punto sobre la carta oficial antes de usarla.
 - **KML:** para verla en un globo o mapa.
 - **CSV:** tramos y horarios para Excel.
