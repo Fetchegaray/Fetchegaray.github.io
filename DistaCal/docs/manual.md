@@ -52,7 +52,7 @@ Arrastrá la línea naranja en la carta y soltala donde quieras: queda un **punt
 En **Evitar** marcá los pasos que no querés usar: Panamá, Suez, Magallanes, Beagle, Malaca, Bab el-Mandeb (mar Rojo), Gibraltar, Canal de la Mancha, Ormuz, Torres, Kiel y Corinto. La app busca otro camino. Si no hay, avisa. El Canal de Corinto arranca marcado porque es muy angosto.
 
 ## De dónde sale la distancia
-- **Planilla:** entre las terminales argentinas de la planilla operativa se usan las millas de esa planilla.
+- **Planilla:** entre las terminales argentinas de la planilla operativa se usan las millas de esa planilla, revisada el 31/12/2026.
 - **Calculada:** en los demás casos la app busca el camino más corto por agua, a unas 3 millas de la costa. En mar abierto usa el círculo máximo, que es la línea más corta sobre la esfera. En canales y ríos sigue el eje navegable.
 - **Aproximada:** la carta no trae el acceso a uno de los puertos y esa parte se estima.
 - Si agregás puntos de paso o evitás un canal, se usa siempre la distancia calculada.
