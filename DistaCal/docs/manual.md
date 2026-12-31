@@ -12,7 +12,7 @@ Calcula distancias y tiempos de navegación entre puertos de todo el mundo, con 
 - Arriba a la izquierda, el menú **Proyecto ▾** tiene todo: **Nuevo proyecto**, **Abrir otro proyecto**, **Abrir archivo**, **Guardar ahora**, **Guardar una copia**, **Cambiar nombre**, **Descargar a este equipo**, **Cerrar proyecto**, **Papelera** y **Borrar este proyecto**.
 - **Se guarda solo** a los pocos segundos de cada cambio, en la base de tu empresa. También con el botón **Guardar** o `Ctrl+S`.
 - **↶** deshace y **↷** rehace, también con `Ctrl+Z` y `Ctrl+Y`. Valen mientras el proyecto está abierto.
-- **Descargar a este equipo** baja un archivo `.sapps`, para guardarlo aparte o pasarlo a otra persona que use DistaCal. **Abrir archivo** lo abre como un proyecto nuevo de tu empresa y no pisa ninguno.
+- **Descargar a este equipo** baja un archivo `.sapps`, cifrado, para guardarlo aparte o pasarlo a otra persona que use DistaCal. Con otros programas no se puede leer. **Abrir archivo** lo abre como un proyecto nuevo de tu empresa y no pisa ninguno.
 - **Papelera** muestra los borrados y permite recuperarlos.
 - La consulta rápida del inicio no se guarda sola: tocá **Armar un proyecto con esta ruta**.
 - Si otra persona guardó el mismo proyecto mientras lo tenías abierto, la app avisa y deja elegir: abrir la otra versión o guardar la tuya como copia.

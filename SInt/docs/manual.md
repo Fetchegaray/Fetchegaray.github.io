@@ -124,7 +124,7 @@ Escribe las instrucciones para el placard que diseñaste, con un dibujo por paso
 - Todos los PDF llevan el encabezado naranja de SAppS en la primera hoja y el sello en el rótulo.
 - **AutoCAD:** archivos DXF en milímetros reales y por capas, juntos en un .zip: planos, corte, modelo 3D armado y modelo explosivo.
 - **Despiece para optimizador:** CSV con largo, ancho, cantidad, veta y cantos.
-- **Proyecto:** archivo `.sint.json` para guardar o pasar a otra persona.
+- **Proyecto:** archivo `.sapps`, cifrado, para guardar o pasar a otra persona. Lo abre cualquier empresa de SAppS que tenga esta app; con otros programas no se puede leer. Los `.json` de antes se siguen abriendo.
 
 ## Cómo calcula
 - **Ancho de la estructura:** el menor ancho, menos la luz con cada pared. El interior descuenta el espesor de los laterales que estén puestos.
@@ -139,7 +139,7 @@ Escribe las instrucciones para el placard que diseñaste, con un dibujo por paso
 Antes de cortar, controlá con la carpintería la medida de placa, el espesor real y el descuento del tapacanto.
 
 ## Cuenta, usuarios y permisos
-- Se entra por el **menú principal de SAppS** (https://app.sapps.com.ar/), con un solo ingreso para todas las apps. Si abrís el enlace directo sin haber ingresado, te lleva al menú.
+- Se entra por el **menú principal de SAppS** (https://fetchegaray.github.io/SApps/), con un solo ingreso para todas las apps. Si abrís el enlace directo sin haber ingresado, te lleva al menú.
 - **← Menú** guarda lo pendiente y vuelve a la pantalla con todas tus apps. **Salir**, en Cuenta, cierra la sesión en todas.
 - La app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo.
 - Si quedaron placares guardados en el navegador de cuando se podía usar sin ingresar, en **Cuenta** se suben a la empresa.

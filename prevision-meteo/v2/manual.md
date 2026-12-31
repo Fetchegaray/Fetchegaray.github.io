@@ -5,7 +5,7 @@ Versión 2 · diciembre 2026. La app pronostica viento, ráfagas, ola, lluvia, v
 ## Ingreso y seguridad
 
 ### Primer ingreso
-1. Abrí el menú principal de SAppS (https://app.sapps.com.ar/) y entrá con el correo y la contraseña inicial que te pasó el administrador.
+1. Abrí el menú principal de SAppS (https://fetchegaray.github.io/SApps/) y entrá con el correo y la contraseña inicial que te pasó el administrador.
 2. Activá el segundo factor: escaneá el código QR con una app de autenticación del celular (Google Authenticator, Microsoft Authenticator u otra) y cargá el código de 6 números. Si no podés escanear, cargá a mano la clave que aparece debajo del QR.
 3. Elegí tu propia contraseña: 10 caracteres o más, con letras y números, distinta de la inicial.
 4. En el menú tocá App Meteo.
@@ -94,7 +94,7 @@ Chart plotter con GPS del celular o tablet. «Iniciar GPS» (permití la ubicaci
 Panel dentro de cada operación:
 - Ruta: abrir, renombrar o eliminar una ruta guardada; guardar la actual; importar GPX, Excel o CSV; exportar GPX (OpenCPN) y KML (Google Earth).
 - Informes: exportar PDF o Excel, imprimir el resumen y copiar el enlace.
-- Operación completa: exportar e importar en .json (ruta, perfil de límites y datos). Importar crea una operación nueva.
+- Operación completa: exportar e importar en `.sapps`, un archivo cifrado con la ruta, el perfil de límites y los datos. Importar crea una operación nueva. Lo abre cualquier empresa de SAppS que tenga esta app; con otros programas no se puede leer. Los `.json` de antes se siguen abriendo.
 
 ### Cámaras en la operación
 Panel «Cámaras»: elegí el perfil de cámaras de la operación y se ven ahí mismo. «Administrar cámaras» lleva a Herramientas → Cámaras.
@@ -162,7 +162,7 @@ EZVIZ sin equipos extra: en open.ezvizlife.com (mismo usuario de la app EZVIZ) c
 Elegí qué secciones incluir y la meteorología a exportar. El Excel lleva una hoja por sección; los gráficos van solo en el PDF. El PDF y el resumen impreso llevan el encabezado naranja de SAppS.
 
 ### Datos y configuración
-Exportar o importar toda la configuración en un archivo, y cerrar sesión. Con sesión, todo vive en la base de tu empresa.
+Exportar o importar toda la configuración en un archivo `.sapps`, y cerrar sesión. Con sesión, todo vive en la base de tu empresa.
 
 ### Centro de control
 Para mostrar la app en pantallas adicionales: el monitor externo de una PC, una TV por HDMI o una TV por WiFi. Hace falta el módulo «Centro de control». Funciona mejor en Chrome o Edge.

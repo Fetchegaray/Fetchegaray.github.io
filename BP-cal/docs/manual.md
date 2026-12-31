@@ -217,7 +217,7 @@ Tensiones de curvado de la tubería, diseño de la zanja, anclajes en tierra, gu
 ## Ingreso y cuenta
 
 ### Ingresar
-Se entra por el menú principal de SAppS (https://app.sapps.com.ar/), con un solo ingreso para todas las apps: correo, contraseña y el código de 6 números de la app de autenticación del celular. Después tocá **BP-cal**. Si abrís el enlace directo sin haber ingresado, te lleva al menú.
+Se entra por el menú principal de SAppS (https://fetchegaray.github.io/SApps/), con un solo ingreso para todas las apps: correo, contraseña y el código de 6 números de la app de autenticación del celular. Después tocá **BP-cal**. Si abrís el enlace directo sin haber ingresado, te lleva al menú.
 - **Acceso:** te lo da el administrador de tu empresa, o el de la plataforma. Estar en otra app no alcanza.
 - **Primer ingreso:** con la contraseña inicial que te dieron, activás el segundo factor (escaneás el QR con Google Authenticator, Microsoft Authenticator u otra) y elegís tu propia contraseña: 10 caracteres o más, con letras y números.
 - **Cuánto dura:** la app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo.
@@ -256,4 +256,4 @@ Los que ya trajiste aparecen como «Ya está en la flota» y no se repiten. Lo p
 - **Con la sesión iniciada:** la flota, los certificados, los cálculos y tu tabla Te se guardan en la base de la empresa (Supabase), y los ve todo el equipo de la empresa desde cualquier equipo. Los datos de BP-cal están en una base aparte de los de App Meteo. La tabla Te es de cada usuario. La pantalla de la última vez queda en el navegador.
 - **Sin sesión:** todo se guarda en el navegador de este equipo. Si borrás los datos del navegador, se pierden.
 - **Pasar lo del navegador a la empresa:** al ingresar, si en ese navegador hay remolcadores o cálculos guardados sin sesión, la app ofrece subirlos. También se puede hacer después desde **Herramientas → Subir los datos de este navegador**. Lo subido queda además en el navegador, como copia.
-- **Respaldo:** **Flota → Descargar respaldo** baja un archivo con la flota, los certificados, los cálculos y la tabla Te, con o sin sesión. **Cargar respaldo** los suma a donde estés trabajando.
+- **Respaldo:** **Flota → Descargar respaldo** baja un archivo `.sapps`, cifrado, con la flota, los certificados, los cálculos y la tabla Te, con o sin sesión. **Cargar respaldo** los suma a donde estés trabajando. Lo abre cualquier empresa de SAppS que tenga esta app; con otros programas no se puede leer. Los `.json` de antes se siguen abriendo.

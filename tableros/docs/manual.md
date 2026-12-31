@@ -12,7 +12,7 @@ Stab sirve para diseñar tableros funcionales, tableros de distribución, planos
 
 ## Ingresar, volver al menú y salir
 
-- Se entra por el **menú principal de SAppS** (https://app.sapps.com.ar/), con un solo ingreso para todas las apps. Si abrís el enlace directo de Stab sin haber ingresado, te lleva al menú.
+- Se entra por el **menú principal de SAppS** (https://fetchegaray.github.io/SApps/), con un solo ingreso para todas las apps. Si abrís el enlace directo de Stab sin haber ingresado, te lleva al menú.
 - **← Menú** guarda lo pendiente y vuelve a la pantalla con todas tus apps. **Salir**, en Cuenta, cierra la sesión en todas.
 - La app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo.
 - Si quedaron proyectos guardados en el navegador de cuando se podía usar sin ingresar, en **Cuenta** se suben a la empresa.
@@ -20,6 +20,7 @@ Stab sirve para diseñar tableros funcionales, tableros de distribución, planos
 ## Guardar, cerrar y empezar otro proyecto
 
 - **Se guarda solo** a los pocos segundos de cada cambio. También podés tocar **Guardar** o `Ctrl+S`. Queda en la base de tu empresa.
+- **Descargar** baja una copia completa en un archivo `.sapps`, cifrado. Lo abre cualquier empresa de SAppS que tenga esta app; con otros programas no se puede leer. Los `.json` de antes se siguen abriendo.
 - **Cerrar proyecto**, en el menú Proyecto, cierra el actual y vuelve al inicio.
 - **Nuevo proyecto**, en el mismo lugar, cierra el actual y abre el formulario para arrancar otro.
 - En los dos casos, si quedó algo sin guardar pregunta: **Guardar y cerrar**, **Cerrar sin guardar** o **Cancelar**. «Cerrar sin guardar» descarta solo lo que cambiaste después del último guardado automático.
@@ -63,7 +64,7 @@ En el menú Proyecto ves el árbol completo. Un tablero con borde rojo tiene alg
 
 ## Tablero funcional
 
-Es la herramienta de mímicos y esquemas de siempre. Arriba elegís entre **Mímico**, que es el frente del tablero, **Esquema**, que es el circuito de comando, e **Interior**, que es lo que va en el fondo del gabinete. Abre los archivos `.mimico.json` de la versión de escritorio.
+Es la herramienta de mímicos y esquemas de siempre. Arriba elegís entre **Mímico**, que es el frente del tablero, **Esquema**, que es el circuito de comando, e **Interior**, que es lo que va en el fondo del gabinete. Los tableros se bajan y se abren en `.sapps`. También abre los `.mimico.json` de la versión de escritorio.
 
 El mímico tiene cuatro vistas del mismo diseño: **Layout** (`1`), con los componentes como se ven; **Mímico (impresión)** (`2`), para el autoadhesivo; **Perforaciones** (`3`), con los calados acotados; y **3D**.
 
