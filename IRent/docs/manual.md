@@ -67,6 +67,7 @@ Debajo de cada fecha dice su origen:
 ### Cargar el vencimiento y el importe de una factura
 - **Con el PDF:** en la columna **Factura**, tocá **Subir factura** y elegí la que te manda la empresa por correo. La app lee el vencimiento, el importe y el número de cliente, y abre una ventana para revisarlos. Confirmá con **Guardar la factura**.
 - **Si no la puede leer,** la misma ventana lo avisa y deja cargar los datos a mano. Las fotos y los PDF escaneados no se leen. **Ver el archivo** lo abre en otra pestaña para copiarlos.
+- **Si la fecha es de otro mes:** cuando está a más de dos meses y medio del mes abierto, en la factura o en el recibo, la app la muestra pero no la carga sola. Cambiá al mes que corresponde y subí el archivo ahí, o tocá **Usar esa fecha**.
 - **Consultar en…:** abre la página de la empresa y copia el número de cliente para pegarlo. La empresa puede pedir clave o un control contra robots, por eso la app no entra sola.
 - **A mano:** escribí la fecha en la columna **Vence**.
 - **Si la subiste como recibo por error:** tocá el nombre del concepto, después **Es una factura**, **Leer datos** y **Guardar**.
