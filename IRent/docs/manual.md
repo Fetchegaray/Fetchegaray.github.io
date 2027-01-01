@@ -49,7 +49,9 @@ Con **‹** y **›** se cambia de mes. Cada fila es un concepto.
 - **Importe:** se escribe cuando llega la factura. El alquiler se calcula solo. **Copiar importes del mes anterior** completa los vacíos para tener una estimación.
 - **Pagado:** lo marca pagado con la fecha de hoy. La fecha se puede corregir.
 - **Atrasado:** se marca solo si la fecha de pago es posterior a un vencimiento confirmado, y se puede cambiar a mano.
-- **Recibo** y **Adjuntar:** para saber si llegó el recibo y guardar el archivo. Van PDF, fotos, Word y Excel de hasta 40 MB. Las fotos se achican solas.
+- **Factura:** **Subir factura** guarda la factura de la empresa y carga su vencimiento y su importe.
+- **Recibo de pago:** **Subir recibo** guarda el comprobante y marca el pago con su fecha. La casilla sirve para anotar que lo tenés aunque no lo subas.
+- Van PDF, fotos, Word y Excel de hasta 40 MB. Las fotos se achican solas. Con **+** se agrega otro archivo.
 - Tocando el **nombre del concepto** se abre el detalle: varios pagos, otro vencimiento, nota, archivos y «Este mes no corresponde».
 - **+ Otro concepto** agrega algo solo de ese mes, como un arreglo o una multa.
 
@@ -61,10 +63,15 @@ Debajo de cada fecha dice su origen:
 - Lo que se cobra en la liquidación vence junto con el alquiler; debajo se ve cuándo vence la factura.
 
 ### Cargar el vencimiento y el importe de una factura
-- **Con el PDF:** tocá **Adjuntar** y elegí la factura que te manda la empresa por correo. La app lee el vencimiento, el importe y el número de cliente, y los muestra para confirmar con **Es la factura: guardar**. Si era un comprobante de pago, tocá **Es un recibo de pago**. Las fotos y los PDF escaneados no se leen: cargá los datos a mano.
+- **Con el PDF:** en la columna **Factura**, tocá **Subir factura** y elegí la que te manda la empresa por correo. La app lee el vencimiento, el importe y el número de cliente, y abre una ventana para revisarlos. Confirmá con **Guardar la factura**.
+- **Si no la puede leer,** la misma ventana lo avisa y deja cargar los datos a mano. Las fotos y los PDF escaneados no se leen. **Ver el archivo** lo abre en otra pestaña para copiarlos.
 - **Consultar en…:** abre la página de la empresa y copia el número de cliente para pegarlo. La empresa puede pedir clave o un control contra robots, por eso la app no entra sola.
 - **A mano:** escribí la fecha en la columna **Vence**.
+- **Si la subiste como recibo por error:** tocá el nombre del concepto, después **Es una factura**, **Leer datos** y **Guardar**.
 - La empresa y el número de cliente se cargan en el asistente o en **Contrato**, **Servicios**.
+
+### Subir el recibo de un pago
+En la columna **Recibo de pago**, tocá **Subir recibo**. Si es un PDF, la app lee la fecha, el importe y el número de operación. Revisalos y tocá **Guardar y marcar pagado**. Con **Solo guardar el recibo** queda el archivo sin tocar el pago. Si el importe es menor que lo que falta, el resto queda pendiente.
 
 ### Registrar lo que pagó el locatario
 **Registrar pago** pide el monto y la fecha de la transferencia y lo reparte entre los conceptos de la liquidación.
