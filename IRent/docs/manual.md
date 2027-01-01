@@ -21,6 +21,8 @@ Alquileres mes a mes: liquidaciones, servicios, pagos y actualizaciones.
 - **Borrar** manda el alquiler a la **Papelera**, de donde se puede recuperar.
 
 ## Cargar un alquiler nuevo
+**Ningún dato es obligatorio.** Podés dejar campos vacíos o usar una referencia en lugar de nombres y direcciones; sin dirección, queda como «Alquiler 1». Si falta un dato, alguna función puede no estar disponible: sin importe no hay alquiler en la liquidación, y sin correo hay que escribirlo al mandarla. Lo que cargues de más, incluidos los datos de otras personas, queda bajo tu responsabilidad, como dicen los términos de uso.
+
 **+ Nuevo alquiler** abre un asistente de cinco pasos:
 1. **Propiedad y personas:** dirección, locatario, locador, garantía y, si corresponde, administración.
 2. **Contrato y valor:** fechas de inicio y fin, moneda, alquiler inicial, día de vencimiento, depósito e interés por mora.
