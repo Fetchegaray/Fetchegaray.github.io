@@ -110,6 +110,8 @@ Con administración, **Rendición al dueño** muestra lo cobrado, menos los gast
 Muestra cada actualización con su cálculo.
 - **IPC, los últimos publicados:** toma los últimos meses que ya salieron antes de la actualización. Ejemplo: trimestral en agosto, toma abril, mayo y junio. Es la opción de partida, porque permite liquidar antes del vencimiento.
 - **IPC, los meses completos del período:** en agosto toma mayo, junio y julio. Julio sale a mitad de agosto: hasta entonces se cobra el valor anterior y la diferencia queda como saldo.
+- **Solo meses dentro del contrato:** viene tildado. Deja afuera el IPC de los meses anteriores al inicio. Ejemplo: un contrato que empieza el 30 de enero y actualiza en mayo toma febrero y marzo, sin enero. El mes de inicio cuenta si el contrato empieza antes del día 25. Se cambia en **Contrato**, **Actualización**.
+- Conviene no cambiar de una forma a la otra con el contrato en marcha: se puede saltear o repetir un mes.
 - Vale lo que dice la cláusula del contrato.
 - **ICL, UVA y CER:** usan el valor del día que se cumple el período, dividido por el del día de la actualización anterior.
 - **Casa Propia, Salarios y Otro:** la app pide el porcentaje de aumento en cada actualización.
@@ -139,6 +141,7 @@ Permite corregir todos los datos del asistente.
 ## Ayuda
 - **Asistente:** responde con IA usando este manual, lo que fue aprendiendo y la pantalla que estás viendo. Hay un cupo de 60 preguntas por día y por persona.
 - **Manual** se puede buscar por palabras. **Novedades** muestra qué cambió en cada versión. `F1` abre y cierra la ayuda.
+- **Ayuda breve:** dejá el mouse quieto un momento sobre un campo o un botón y aparece para qué sirve. Se apaga con **Ayuda al pasar el mouse**, arriba en el panel de Ayuda.
 
 ## Cuenta, usuarios y permisos
 - El titular o administrador de la empresa da de alta y de baja a su gente y reparte los módulos habilitados. Las empresas se manejan en la Consola master.
