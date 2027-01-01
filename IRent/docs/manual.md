@@ -1,0 +1,145 @@
+# IRent · Manual
+
+## Qué hace
+Alquileres mes a mes: liquidaciones, servicios, pagos y actualizaciones.
+
+## Ingresar, volver al menú y salir
+- Se entra por el **menú principal de SAppS** (https://app.sapps.com.ar/), con un solo ingreso para todas las apps: correo, contraseña y el código de 6 números del celular. El enlace directo a esta app lleva al menú si no ingresaste.
+- **← Menú** guarda lo pendiente y vuelve a la pantalla con todas tus apps. **Salir**, en Cuenta, cierra la sesión en todas.
+- La app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo.
+
+## Perfiles: dueños, administrador y honorarios
+- En el inicio, **Perfiles** define cómo se usa la app: **Alquilo lo mío**, **Administro para otros** o **Las dos cosas**.
+- Ahí se cargan los **dueños**, el **administrador**, los **datos para el pago** (alias, CBU), el **logo** de los PDF y la **firma** de los correos.
+- Los **honorarios** pueden ser un porcentaje del alquiler cobrado, un porcentaje de todo lo cobrado o un monto fijo por mes, con o sin IVA. Son los de partida: en cada alquiler se pueden cambiar.
+- Los perfiles son de toda la empresa. Cada alquiler guarda una copia: si cambiás un dato de un dueño, actualizalo también en los alquileres que ya existen, en **Contrato**.
+
+## Inicio
+- Muestra todos los alquileres: lo que hay para cobrar en el mes, lo vencido, los recibos que faltan y la próxima actualización.
+- **Para hacer** junta lo urgente: pagos vencidos, importes sin cargar, liquidaciones sin mandar, actualizaciones, contratos por terminar y garantías por vencer. El botón lleva a la pantalla que corresponde.
+- Con más de un dueño, arriba se elige cuál ver. **Exportar a Excel** baja el resumen de todos.
+- **Borrar** manda el alquiler a la **Papelera**, de donde se puede recuperar.
+
+## Cargar un alquiler nuevo
+**+ Nuevo alquiler** abre un asistente de cinco pasos:
+1. **Propiedad y personas:** dirección, locatario, locador, garantía y, si corresponde, administración.
+2. **Contrato y valor:** fechas de inicio y fin, moneda, alquiler inicial, día de vencimiento, depósito e interés por mora.
+3. **Actualización:** índice, cada cuánto y redondeo. Muestra cómo va quedando el alquiler.
+4. **Servicios e impuestos:** quién paga cada cosa y cómo se cobra.
+5. **Revisar y crear.** Después todo se puede corregir en **Contrato**.
+
+### Meses que se cobran
+- **Meses enteros:** cada mes se cobra completo. Si el contrato empieza del día 25 en adelante, el primer mes que se cobra es el siguiente; se puede cambiar.
+- **Proporcional:** el primer y el último mes se cobran según los días.
+
+### Quién paga y cómo se cobra
+- **Locatario, se suma a la liquidación:** lo paga junto con el alquiler.
+- **Locatario, lo paga directo:** lo paga al proveedor. La app controla el pago y el recibo.
+- **Locatario, viene en las expensas:** no aparece en el mes, para no contarlo dos veces.
+- **Locador:** no se cobra, pero se puede seguir su pago.
+- **Compartido:** se carga el total y se cobra el porcentaje del locatario.
+
+## Guardado
+- **Se guarda solo** a los pocos segundos de cada cambio, en la base de tu empresa. También con `Ctrl+S`.
+- **↶** deshace el último cambio.
+- Si otra persona guardó el mismo alquiler mientras lo tenías abierto, la app avisa y deja elegir: abrir la otra versión o guardar la tuya como copia.
+
+## Mes
+Con **‹** y **›** se cambia de mes. Cada fila es un concepto.
+- **Importe:** se escribe cuando llega la factura. El alquiler se calcula solo. **Copiar importes del mes anterior** completa los vacíos para tener una estimación.
+- **Pagado:** lo marca pagado con la fecha de hoy. La fecha se puede corregir.
+- **Atrasado:** se marca solo si la fecha de pago es posterior a un vencimiento confirmado, y se puede cambiar a mano.
+- **Recibo** y **Adjuntar:** para saber si llegó el recibo y guardar el archivo. Van PDF, fotos, Word y Excel de hasta 40 MB. Las fotos se achican solas.
+- Tocando el **nombre del concepto** se abre el detalle: varios pagos, otro vencimiento, nota, archivos y «Este mes no corresponde».
+- **+ Otro concepto** agrega algo solo de ese mes, como un arreglo o una multa.
+
+### De dónde salen los vencimientos
+Debajo de cada fecha dice su origen:
+- **De la factura:** la cargaste vos o la leyó la app. Es la única firme para luz, gas y agua, porque cambia todos los meses.
+- **Calendario de AGIP:** ABL e Inmobiliario de la Ciudad de Buenos Aires usan el calendario oficial. Con el número de partida, la app sabe si es par o impar.
+- **Estimado:** todavía no la cargaste. Toma el día del último mes cargado. Una fecha estimada nunca marca atraso ni vencido: pasada la fecha, el estado dice **Confirmar vencimiento**.
+- Lo que se cobra en la liquidación vence junto con el alquiler; debajo se ve cuándo vence la factura.
+
+### Cargar el vencimiento y el importe de una factura
+- **Con el PDF:** tocá **Adjuntar** y elegí la factura que te manda la empresa por correo. La app lee el vencimiento, el importe y el número de cliente, y los muestra para confirmar con **Es la factura: guardar**. Si era un comprobante de pago, tocá **Es un recibo de pago**. Las fotos y los PDF escaneados no se leen: cargá los datos a mano.
+- **Consultar en…:** abre la página de la empresa y copia el número de cliente para pegarlo. La empresa puede pedir clave o un control contra robots, por eso la app no entra sola.
+- **A mano:** escribí la fecha en la columna **Vence**.
+- La empresa y el número de cliente se cargan en el asistente o en **Contrato**, **Servicios**.
+
+### Registrar lo que pagó el locatario
+**Registrar pago** pide el monto y la fecha de la transferencia y lo reparte entre los conceptos de la liquidación.
+- Si es **menos** que el total, queda tildado **Es un pago parcial** y lo que falta pasa como «Saldo» a la liquidación del mes siguiente. Si lo destildás, queda como deuda de ese mes.
+- Si es **más**, la diferencia queda a favor del locatario y la app la ofrece para descontar.
+- Si pagó tarde y el contrato prevé interés, ofrece sumarlo.
+
+### Pago parcial de un solo concepto
+Tildá **Parcial** en la fila, poné cuánto pagó y guardá: lo que falta pasa al mes siguiente.
+
+### Factura que cruza dos meses
+En el detalle del concepto, abrí **La factura cruza meses o se reparte por días**, cargá el total, los días a cargo y los días del período, y tocá **Calcular la parte**.
+
+### Alquiler en dólares
+Arriba aparece la **cotización del dólar**. La app propone el dólar minorista del Banco Central y se puede cambiar por la que diga el contrato. Se ven las dos monedas.
+
+## Planilla
+Todo el contrato en una tabla, con un color por situación: **verde**, a término; **amarillo**, pagó tarde o parcial; **rojo**, vencido; **azul**, falta pagar y no venció; **gris**, sin importe. Tocando un casillero se abre ese mes. Se exporta a **Excel** y a **PDF**.
+
+## Liquidación
+A la izquierda se ve la liquidación tal como sale en el PDF. A la derecha, los ajustes y el correo.
+
+### Descontar un monto a favor del locatario
+En **A favor del locatario**, tocá **+ Descontar un monto**, poné el importe y, si querés, a qué corresponde. Se resta del total y sale en el PDF con el comentario. Si en un mes anterior pagó de más, aparece **Descontarlos**. Si el descuento es mayor que el total, el resto pasa al mes siguiente.
+
+### Interés por mora
+Si el mes anterior se pagó tarde y el contrato lo prevé, la app calcula el interés y pregunta: **Sumar a esta liquidación** o **No cobrarlo**. Nunca lo cobra sola.
+
+### Deuda de meses anteriores
+Si quedó algo impago, **Pasarla a esta liquidación** la suma como saldo.
+
+### Mandar la liquidación
+El correo se arma solo y se puede corregir antes de mandarlo. La app no envía nada por su cuenta.
+- **Abrir en Outlook:** baja un borrador con los adjuntos puestos. Abrilo y envialo.
+- **Abrir en Gmail:** abre el correo escrito y baja los adjuntos, porque Gmail no deja adjuntar solo. Arrastralos al correo.
+- **WhatsApp:** en el celular comparte el mensaje con el PDF. En la computadora abre WhatsApp y baja el PDF.
+- **Copiar texto** y **Bajar adjuntos:** para cualquier otro programa.
+
+### Rendición al dueño
+Con administración, **Rendición al dueño** muestra lo cobrado, menos los gastos que pagó la administración y los honorarios. Se tilda qué pagó la administración; lo demás se le transfiere al dueño.
+
+## Actualizaciones
+Muestra cada actualización con su cálculo.
+- **IPC, los últimos publicados:** toma los últimos meses que ya salieron antes de la actualización. Ejemplo: trimestral en agosto, toma abril, mayo y junio. Es la opción de partida, porque permite liquidar antes del vencimiento.
+- **IPC, los meses completos del período:** en agosto toma mayo, junio y julio. Julio sale a mitad de agosto: hasta entonces se cobra el valor anterior y la diferencia queda como saldo.
+- Vale lo que dice la cláusula del contrato.
+- **ICL, UVA y CER:** usan el valor del día que se cumple el período, dividido por el del día de la actualización anterior.
+- **Casa Propia, Salarios y Otro:** la app pide el porcentaje de aumento en cada actualización.
+- Si falta un dato oficial, la app lo dice y no lo estima.
+- **Poner otro valor** o **Cargar un valor acordado** reemplaza al calculado. Las actualizaciones siguientes parten de ese valor. **Volver al calculado** lo deshace.
+
+## Resúmenes
+- Totales, barras por mes, torta de gastos, atrasos por concepto y evolución del alquiler. Arriba se elige el período.
+- Los atrasos cuentan lo que paga el locatario: cuántos, la demora promedio y el peor caso.
+- Un saldo que pasa de un mes a otro no se cuenta dos veces en los totales.
+- **Exportar a Excel** baja un libro con resumen, gráficos, importes por mes, detalle de pagos, actualizaciones y atrasos. **Bajar PDF** arma el resumen para mandar.
+
+## Contrato
+Permite corregir todos los datos del asistente.
+- **Descargar a este equipo (.sapps)** baja el alquiler completo con sus comprobantes, cifrado. Se abre desde el inicio con **Abrir archivo .sapps**.
+
+### Importar una planilla de Excel
+**Importar planilla** lee un `.xlsx` armado por meses: el nombre del mes y, abajo, las columnas Concepto, Valor, Fecha de pago y Comprobante. Antes de importar muestra qué encontró, las fechas raras y los alquileres distintos a los calculados. Respeta lo que se cobró. Reemplaza lo que haya en esos meses y se puede deshacer.
+
+### Cierre y depósito
+1. En **Cierre y depósito**, poné la fecha de entrega.
+2. Elegí la base: el mismo monto del depósito o el valor del último alquiler, según el contrato.
+3. Con **+ Agregar**, cargá cada deducción con su motivo, monto y, si querés, fotos o presupuestos. **Sumar lo impago** trae las deudas.
+4. La app muestra si se devuelve todo o cuánto queda. **Ver la hoja de cierre** arma el PDF para firmar.
+5. **Cerrar el contrato** deja de contar los meses siguientes. Se puede **Reabrir**.
+
+## Ayuda
+- **Asistente:** responde con IA usando este manual, lo que fue aprendiendo y la pantalla que estás viendo. Hay un cupo de 60 preguntas por día y por persona.
+- **Manual** se puede buscar por palabras. **Novedades** muestra qué cambió en cada versión. `F1` abre y cierra la ayuda.
+
+## Cuenta, usuarios y permisos
+- El titular o administrador de la empresa da de alta y de baja a su gente y reparte los módulos habilitados. Las empresas se manejan en la Consola master.
+- Roles: **Titular** y **Administrador** manejan usuarios. **Proyectista** crea y cambia proyectos. **Lectura** solo mira.
