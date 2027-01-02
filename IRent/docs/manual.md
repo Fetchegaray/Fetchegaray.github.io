@@ -37,7 +37,7 @@ Alquileres mes a mes: liquidaciones, servicios, pagos y actualizaciones.
 ### Quién paga y cómo se cobra
 - **Locatario, se suma a la liquidación:** lo paga junto con el alquiler.
 - **Locatario, lo paga directo:** lo paga al proveedor. La app controla el pago y el recibo.
-- **Locatario, viene en las expensas:** no aparece en el mes, para no contarlo dos veces.
+- **Locatario, viene en las expensas:** no tiene fila propia en el mes, para no contarlo dos veces. Se ve como comentario debajo de **Expensas ordinarias**, en Mes y en la liquidación: el agua como «+ AYSA» y lo demás con su nombre.
 - **Locador:** no se cobra, pero se puede seguir su pago.
 - **Compartido:** se carga el total y se cobra el porcentaje del locatario.
 
