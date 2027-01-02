@@ -69,6 +69,9 @@ Debajo de cada fecha dice su origen:
 - **Con el PDF:** en la columna **Factura**, tocá **Subir factura** y elegí la que te manda la empresa por correo. La app lee el vencimiento, el importe y el número de cliente, y abre una ventana para revisarlos. Confirmá con **Guardar la factura**.
 - **Si no la puede leer,** la misma ventana lo avisa y deja cargar los datos a mano. Las fotos y los PDF escaneados no se leen. **Ver el archivo** lo abre en otra pestaña para copiarlos.
 - **Si la fecha es de otro mes:** cuando está a más de dos meses y medio del mes abierto, en la factura o en el recibo, la app la muestra pero no la carga sola. Cambiá al mes que corresponde y subí el archivo ahí, o tocá **Usar esa fecha**.
+- **Si ya pasó el primer vencimiento:** cuando la factura tiene dos, un cartel rojo lo avisa y la app carga la fecha y el importe del segundo. **Cargar el primero** lo deshace, por ejemplo si se pagó en término y subís la factura después. Si la subiste a tiempo y el primero pasa sin que se pague, el cartel aparece arriba en **Mes** con el botón **Cargar el segundo**.
+- **Atraso con dos vencimientos:** pagar entre el primero y el segundo no cuenta como atraso. Cuenta desde el segundo.
+- **Deuda de períodos anteriores:** si la factura la informa, debajo de la tabla del mes aparece por servicio el período, el número de factura, el vencimiento y el monto. No se suma a la liquidación. Si el total de la factura ya la incluye y la app lo detecta, podés tocar **Cargar solo lo de este mes**.
 - **Consultar en…:** abre la página de la empresa y copia el número de cliente para pegarlo. La empresa puede pedir clave o un control contra robots, por eso la app no entra sola.
 - **A mano:** escribí la fecha en la columna **Vence**.
 - **Si la subiste como recibo por error:** tocá el nombre del concepto, después **Es una factura**, **Leer datos** y **Guardar**.
@@ -100,6 +103,9 @@ A la izquierda se ve la liquidación tal como sale en el PDF. A la derecha, los 
 
 ### Mostrar u ocultar cómo se calculó el alquiler
 Debajo del título **Cómo se calculó el alquiler**, la casilla **Incluir en la liquidación** decide si ese texto sale en el PDF. Destildada, en la vista queda tachado y en el PDF no aparece. Vale para todos los meses de ese alquiler.
+
+### Mostrarle al locatario la deuda de períodos anteriores
+Si alguna factura del mes informa deuda, la liquidación muestra el título **Deuda de períodos anteriores** con la casilla **Incluir en la liquidación**. Viene destildada: el locatario la ve en el PDF solo si la tildás. Vale para ese mes y nunca incluye los servicios a cargo del locador.
 
 ### Descontar un monto a favor del locatario
 En **A favor del locatario**, tocá **+ Descontar un monto**, poné el importe y, si querés, a qué corresponde. Se resta del total y sale en el PDF con el comentario. Si en un mes anterior pagó de más, aparece **Descontarlos**. Si el descuento es mayor que el total, el resto pasa al mes siguiente.
