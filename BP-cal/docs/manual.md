@@ -220,8 +220,8 @@ Tensiones de curvado de la tubería, diseño de la zanja, anclajes en tierra, gu
 Se entra por el menú principal de SAppS (https://fetchegaray.github.io/SApps/), con un solo ingreso para todas las apps: correo, contraseña y el código de 6 números de la app de autenticación del celular. Después tocá **BP-cal**. Si abrís el enlace directo sin haber ingresado, te lleva al menú.
 - **Acceso:** te lo da el administrador de tu empresa, o el de la plataforma. Estar en otra app no alcanza.
 - **Primer ingreso:** con la contraseña inicial que te dieron, activás el segundo factor (escaneás el QR con Google Authenticator, Microsoft Authenticator u otra) y elegís tu propia contraseña: 10 caracteres o más, con letras y números.
-- **Cuánto dura:** la app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo.
-- **← Menú** vuelve a la pantalla con todas tus apps sin cerrar la sesión. **Salir** la cierra en todas.
+- **Cuánto dura:** la app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo. Si cerrás el navegador sin salir, la sesión se cierra sola al cumplirse esa hora. Tus sesiones abiertas se ven y se cierran desde el menú, en «Sesiones abiertas».
+- **← Menú** vuelve a la pantalla con todas tus apps sin cerrar la sesión. **Cerrar sesión** la cierra.
 - **Datos guardados sin ingresar:** si quedaron en este navegador, la app ofrece subirlos a tu empresa.
 
 ### Roles

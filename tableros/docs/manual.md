@@ -13,8 +13,8 @@ Stab sirve para diseñar tableros funcionales, tableros de distribución, planos
 ## Ingresar, volver al menú y salir
 
 - Se entra por el **menú principal de SAppS** (https://fetchegaray.github.io/SApps/), con un solo ingreso para todas las apps. Si abrís el enlace directo de Stab sin haber ingresado, te lleva al menú.
-- **← Menú** guarda lo pendiente y vuelve a la pantalla con todas tus apps. **Salir**, en Cuenta, cierra la sesión en todas.
-- La app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo.
+- **← Menú** guarda lo pendiente y vuelve a la pantalla con todas tus apps. **Cerrar sesión**, arriba a la derecha (**Salir** en el celular), guarda y cierra la sesión.
+- La app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo. Si cerrás el navegador sin salir, la sesión se cierra sola al cumplirse esa hora. Tus sesiones abiertas se ven y se cierran desde el menú, en «Sesiones abiertas».
 - Si quedaron proyectos guardados en el navegador de cuando se podía usar sin ingresar, en **Cuenta** se suben a la empresa.
 
 ## Guardar, cerrar y empezar otro proyecto

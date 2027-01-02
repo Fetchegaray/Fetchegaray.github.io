@@ -7,8 +7,8 @@ Es una ayuda para decidir. No reemplaza al inspector de la clase, a Prefectura n
 
 ## Ingresar, volver al menú y salir
 - Se entra por el **menú principal de SAppS** (https://app.sapps.com.ar/), con un solo ingreso para todas las apps: correo, contraseña y el código de 6 números del celular. El enlace directo a esta app lleva al menú si no ingresaste.
-- **← Menú** guarda lo pendiente y vuelve a la pantalla con todas tus apps. **Salir**, en Cuenta, cierra la sesión en todas.
-- La app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo.
+- **← Menú** guarda lo pendiente y vuelve a la pantalla con todas tus apps. **Cerrar sesión**, arriba a la derecha (**Salir** en el celular), guarda y cierra la sesión.
+- La app se cierra después de 1 hora sin uso, con un aviso un minuto antes. La sesión no se puede recordar en el equipo. Si cerrás el navegador sin salir, la sesión se cierra sola al cumplirse esa hora. Tus sesiones abiertas se ven y se cierran desde el menú, en «Sesiones abiertas».
 
 ## Proyectos
 - **Nuevo proyecto** pide un nombre y lo abre. **Papelera** muestra los borrados y permite recuperarlos.

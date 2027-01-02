@@ -14,7 +14,7 @@ Versión 2 · diciembre 2026. La app pronostica viento, ráfagas, ola, lluvia, v
 Se entra siempre por el menú principal, con correo, contraseña y el código de 6 números. Es un solo ingreso para todas las apps. Si el código no entra, esperá el siguiente (cambia cada 30 segundos) y revisá que la hora del celular esté en automático. Si abrís el enlace directo de la app sin haber ingresado, te lleva al menú.
 
 ### Cuánto dura la sesión
-La app se cierra después de 1 hora sin uso, y el menú después de 15 minutos. Un minuto antes avisa y podés seguir. Antes de cerrar guarda lo pendiente. La sesión no se puede recordar en el equipo: al cerrar la pestaña hay que volver a ingresar.
+La app se cierra después de 1 hora sin uso, y el menú después de 15 minutos. Un minuto antes avisa y podés seguir. Antes de cerrar guarda lo pendiente. La sesión no se puede recordar en el equipo: al cerrar la pestaña hay que volver a ingresar. Si cerrás el navegador sin salir, la sesión se cierra sola al cumplirse ese plazo. Tus sesiones abiertas se ven y se cierran desde el menú, en «Sesiones abiertas».
 
 ### Volver al menú
 Botón «← Menú», arriba a la derecha. Guarda lo pendiente y vuelve a la pantalla con todas tus apps, sin cerrar la sesión.
@@ -29,7 +29,7 @@ Antes se podía usar la app sin ingresar y los datos quedaban en el navegador. S
 Un enlace a un lugar o a una ruta pide ingresar y después abre ese lugar o esa ruta.
 
 ### Salir
-Botón «Salir» arriba a la derecha. Si hay cambios pendientes, la app termina de guardarlos antes de cerrar.
+Botón «Cerrar sesión» arriba a la derecha. Si hay cambios pendientes, la app termina de guardarlos antes de cerrar.
 
 ## Pantalla y navegación
 
