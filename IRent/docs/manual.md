@@ -19,6 +19,7 @@ Alquileres mes a mes: liquidaciones, servicios, pagos y actualizaciones.
 - **Para hacer** junta lo urgente: pagos vencidos, importes sin cargar, liquidaciones sin mandar, actualizaciones, contratos por terminar y garantías por vencer. El botón lleva a la pantalla que corresponde.
 - Con más de un dueño, arriba se elige cuál ver. **Exportar a Excel** baja el resumen de todos.
 - **Borrar** manda el alquiler a la **Papelera**, de donde se puede recuperar.
+- Si tu plan tiene un límite de alquileres, arriba dice cuántos llevás. Los que están en la papelera no cuentan; los terminados, sí. Antes de borrar uno terminado, bajalo en **Contrato** con **Descargar a este equipo (.sapps)** para conservarlo.
 
 ## Cargar un alquiler nuevo
 **Ningún dato es obligatorio.** Podés dejar campos vacíos o usar una referencia en lugar de nombres y direcciones; sin dirección, queda como «Alquiler 1». Si falta un dato, alguna función puede no estar disponible: sin importe no hay alquiler en la liquidación, y sin correo hay que escribirlo al mandarla. Lo que cargues de más, incluidos los datos de otras personas, queda bajo tu responsabilidad, como dicen los términos de uso.
