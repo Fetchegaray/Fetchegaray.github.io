@@ -48,7 +48,7 @@ Alquileres mes a mes: liquidaciones, servicios, pagos y actualizaciones.
 
 ## Mes
 Con **‹** y **›** se cambia de mes. Cada fila es un concepto.
-- **Importe:** se escribe cuando llega la factura. El alquiler se calcula solo. **Copiar importes del mes anterior** completa los vacíos para tener una estimación.
+- **Importe:** se escribe cuando llega la factura. El alquiler se calcula solo, y debajo dice cómo: la última actualización, los índices y cuándo es la próxima. **Copiar importes del mes anterior** completa los vacíos para tener una estimación.
 - **Pagado:** lo marca pagado con la fecha de hoy. La fecha se puede corregir.
 - **Atrasado:** se marca solo si la fecha de pago es posterior a un vencimiento confirmado, y se puede cambiar a mano.
 - **Factura:** **Subir factura** guarda la factura de la empresa y carga su vencimiento y su importe.
@@ -96,6 +96,9 @@ Todo el contrato en una tabla, con un color por situación: **verde**, a términ
 
 ## Liquidación
 A la izquierda se ve la liquidación tal como sale en el PDF. A la derecha, los ajustes y el correo.
+
+### Mostrar u ocultar cómo se calculó el alquiler
+Debajo del título **Cómo se calculó el alquiler**, la casilla **Incluir en la liquidación** decide si ese texto sale en el PDF. Destildada, en la vista queda tachado y en el PDF no aparece. Vale para todos los meses de ese alquiler.
 
 ### Descontar un monto a favor del locatario
 En **A favor del locatario**, tocá **+ Descontar un monto**, poné el importe y, si querés, a qué corresponde. Se resta del total y sale en el PDF con el comentario. Si en un mes anterior pagó de más, aparece **Descontarlos**. Si el descuento es mayor que el total, el resto pasa al mes siguiente.
