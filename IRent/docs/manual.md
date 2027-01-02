@@ -107,6 +107,9 @@ Debajo del título **Cómo se calculó el alquiler**, la casilla **Incluir en la
 ### Mostrarle al locatario la deuda de períodos anteriores
 Si alguna factura del mes informa deuda, la liquidación muestra el título **Deuda de períodos anteriores** con la casilla **Incluir en la liquidación**. Viene destildada: el locatario la ve en el PDF solo si la tildás. Vale para ese mes y nunca incluye los servicios a cargo del locador.
 
+### Comprobantes de los servicios que paga directo
+La columna **Comprobante** dice **Enviado** si en **Mes** subiste el recibo o tildaste que lo tenés, y **Falta enviar** si no. El correo pide los que faltan, para que el locatario los mande apenas pague cada servicio, sin esperar al vencimiento.
+
 ### Descontar un monto a favor del locatario
 En **A favor del locatario**, tocá **+ Descontar un monto**, poné el importe y, si querés, a qué corresponde. Se resta del total y sale en el PDF con el comentario. Si en un mes anterior pagó de más, aparece **Descontarlos**. Si el descuento es mayor que el total, el resto pasa al mes siguiente.
 
